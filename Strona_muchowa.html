@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wędkarstwo muchowe</title>
+
+  <style>
+    :root {
+      --green: #244c3a;
+      --light: #edf3e9;
+      --gold: #d69d45;
+      --text: #26332d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--light);
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 430px;
+      display: grid;
+      place-items: center;
+      padding: 30px 20px;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(rgba(20, 60, 45, 0.62), rgba(20, 60, 45, 0.7)),
+        url("https://images.unsplash.com/photo-1498623116890-37e912163d5d?auto=format&fit=crop&w=1600&q=80")
+        center / cover;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      animation: pojawienie 1s ease-out both;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 1.25rem;
+      animation: pojawienie 1.2s ease-out both;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 25px;
+      padding: 14px;
+      background: var(--green);
+    }
+
+    nav a {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      transition: color 250ms ease, transform 250ms ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    main {
+      max-width: 1100px;
+      min-height: 500px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      display: none;
+      margin-bottom: 48px;
+      scroll-margin-top: 85px;
+      animation: pojawienie 700ms ease-out both;
+    }
+
+    section:target,
+    body:not(:has(section:target)) #o-wedkowaniu {
+      display: block;
+    }
+
+    h2 {
+      display: inline-block;
+      color: var(--green);
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      padding: 22px;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
+      transition:
+        transform 300ms ease,
+        box-shadow 300ms ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.14);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--green);
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: white;
+      background: var(--green);
+    }
+
+    @keyframes pojawienie {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div>
+      <h1>Wędkarstwo muchowe</h1>
+      <p>Precyzja, spokój i bliski kontakt z naturą</p>
+    </div>
+  </header>
+
+  <nav aria-label="Menu główne">
+    <a href="#o-wedkowaniu">O wędkarstwie</a>
+    <a href="#sprzet">Sprzęt</a>
+    <a href="#muchy">Kultowe muchy</a>
+    <a href="#ryby">Poznaj ryby</a>
+    <a href="#techniki">Techniki</a>
+  </nav>
+
+  <main>
+    <section id="o-wedkowaniu">
+      <h2>O wędkarstwie muchowym</h2>
+      <p>
+        Wędkarstwo muchowe polega na łowieniu ryb za pomocą sztucznych
+        imitacji owadów, larw i małych ryb. Wędkarz z pomocą wędki i sznura
+        wykonuje przemyślane rzuty, a następnie prowadzi muchę w taki sposób,
+        aby naturalnie poruszała się w wodzie.
+      </p>
+      <p>
+        Sukces zależy głównie od obserwacji rzeki, sprawnego dobierania muchy
+        i prowadzenia jej zgodnie z nurtem oraz głębokością. Podczas łowienia
+        warto zwrócić uwagę na pogodę, porę dnia i występujące nad wodą owady.
+        Dzięki temu łatwiej zrozumieć, czego szukają ryby.
+      </p>
+      <p>
+        Wędkarstwo muchowe łączy precyzyjne rzuty z cierpliwością i znajomością
+        przyrody. Łowić można z brzegu albo brodząc w płytkiej wodzie. W obu
+        przypadkach trzeba poruszać się spokojnie i nie wchodzić w łowisko
+        zbyt blisko ryb.
+      </p>
+      <p>
+        Ważne jest odpowiedzialne traktowanie łowiska. Warto używać
+        odpowiednich haczyków i szybko odhacowywać rybę, ograniczając czas
+        jej przebywania poza wodą. Przywócenie ryby blisko powierzchni oraz
+        delikatne wypuszczenie jej bezpośrednio do nurtu pomaga zachować jej
+        siły i zwiększa szanse na przetrwanie.
+      </p>
+    </section>
+
+    <section id="sprzet">
+      <h2>Podstawowy sprzęt</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Wędka</h3>
+          <p>
+            Jej długość i klasa powinny pasować do łowiska oraz rodzaju
+            używanych much.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Kołowrotek</h3>
+          <p>
+            Powinien być lekki i dopasowany do wędki oraz sznura muchowego.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Sznur i przypon</h3>
+          <p>
+            Sznur pomaga zarzucić lekką muchę, a przypon łączy go z muchą.
+            Cienki przypon jest mniej widoczny pod wodą.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Muchy</h3>
+          <p>
+            Wybiera się je zależnie od owadów obecnych nad wodą i aktywności
+            ryb.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="muchy">
+      <h2>Kultowe muchy</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Mayflies — jętki</h3>
+          <p>
+            Klasyczne imitacje jętek, na przykład Adams, są używane jako suche
+            muchy. Naśladują owady unoszące się na powierzchni wody.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Caddisflies — chruściki</h3>
+          <p>
+            Chruściki występują w wielu rzekach. Ich imitacje, takie jak Elk Hair
+            Caddis, mogą być prowadzone na powierzchni wody.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Stoneflies — widelnice</h3>
+          <p>
+            Imitacje widelnic, na przykład stimulator, są popularne zwłaszcza na
+            górskich rzekach. Można je stosować jako suche muchy.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ryby">
+      <h2>Ryby łowione na muchę</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Pstrąg</h3>
+          <p>
+            Pstrąg potokowy i pstrąg tęczowy żyją w chłodnych, czystych i
+            dobrze natlenionych wodach. Chętnie atakują jętki, nimfy i małe
+            imitacje rybek. Ich ostrożność i szybkie reakcje sprawiają, że
+            stanowią popularny cel wędkarstwa muchowego.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Głowacica</h3>
+          <p>
+            Głowacica to duża i drapieżna ryba występująca w górskich rzekach.
+            Poluje na inne ryby i większe zwierzęta wodne. Wędkarze muchowi
+            łowią ją najczęściej większymi streamerami, prowadzącymi imitację
+            małej ryby.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Lipień</h3>
+          <p>
+            Lipień wyróżnia się wysoką, często czerwoną lub fioletową płetwą
+            grzbietową. Żeruje głównie na owadach opadających na wodę oraz
+            larwach żyjących pod powierzchnią. Często łowi się go na muchy
+            suche i nimfy.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Kleń</h3>
+          <p>
+            Kleń przebywa zwykle w rzekach o umiarkowanym nurcie, blisko brzegu,
+            podwisłych gałęzi i kamieni. Żywi się głównie owadami oraz ich
+            larwami. Na muchy można go łowić zwykle latem i jesienią.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="techniki">
+      <h2>Popularne techniki</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Sucha mucha</h3>
+          <p>
+            Sucha mucha płynie po powierzchni i imituje dorosłego owada.
+            Kontakt ryby z muchą jest często wyraźnie widoczny i bardzo dynamiczny.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Nimfa</h3>
+          <p>
+            Nimfa naśladuje podwodną larwę i jest prowadzona pod powierzchnią
+            wody, zwykle wzdłuż głębszych miejsc i stref nurtu.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Streamer</h3>
+          <p>
+            Większa mucha przypominająca małą rybkę lub inną zdobycz.
+            Należy ją prowadzić rytmicznie, umożliwiając szybkie zmiany kierunku.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Wędkuj odpowiedzialnie. Szanuj ryby i środowisko naturalne.</p>
+  </footer>
+</body>
+</html>
